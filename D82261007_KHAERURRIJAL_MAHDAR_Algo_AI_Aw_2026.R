@@ -1,14 +1,5 @@
 # =====================================================================
 # Final Assignment - Algoritma Kecerdasan Buatan (S2 Teknik Informatika UNHAS)
-# Topik : Logistic Regression dan K-Means Clustering
-# Cara  : set working directory ke folder yang berisi
-#         dataset_A_logreg.csv dan dataset_B_kmeans.csv, lalu Run/Source.
-# Output: tampilan konsol terformat, 4 plot (tampil di RStudio, disimpan ke
-#         folder output_plot/ sebagai PNG + 1 file PDF), serta file CSV hasil.
-#         Plot: (1) Probabilitas kelulusan per mahasiswa, (2) Hasil K-Means,
-#               (3) Task 4: probabilitas Dataset C & mahasiswa yang berubah,
-#               (4) Task 4: perbandingan metrik threshold 0.5 vs 0.7.
-# Paket : hanya base R (tidak perlu install apa pun).
 # =====================================================================
 
 options(width = 100, digits = 4)
